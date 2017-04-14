@@ -7,3 +7,8 @@ Accuracies -
 10 Trees = 51.5 %
 100 Trees: 56.025 %
 
+HMM: using seqlearn
+
+complete data in single run: 37%
+only one session data of one user: 41%
+
