@@ -33,5 +33,5 @@ Result: accuracy = 60% on testing data. Testing accuracy on all 31216
 number of epochs = 100
 Accuracy: overall 71%
 Subject 1: 79.56%
-Subject 2: 
+Subject 2: 70.44%
 Subject 3: 63.47%
