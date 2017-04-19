@@ -13,6 +13,12 @@ complete data in single run: 37%
 only one session data of one user: 41%
 
 
+Data:
+Subject 1: 10525 = 
+Subject 2: 10397 = 3471, 3455, 3471
+Subject 3: from 20922 to end
+
+
 Neural Network:
 Configuration: 75, 12, 8, 3
 12 - uniform relu
@@ -24,3 +30,8 @@ metric = accuracy
 Training: epochs = 10, batch_size = 150. Total training = 1500 out of 31216
 Result: accuracy = 60% on testing data. Testing accuracy on all 31216
 
+number of epochs = 100
+Accuracy: overall 71%
+Subject 1: 79.56%
+Subject 2: 
+Subject 3: 63.47%
