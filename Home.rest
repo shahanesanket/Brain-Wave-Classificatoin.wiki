@@ -31,7 +31,7 @@ Training: epochs = 10, batch_size = 150. Total training = 1500 out of 31216
 Result: accuracy = 60% on testing data. Testing accuracy on all 31216
 
 number of epochs = 100
-Accuracy: overall 71%
-Subject 1: 79.56%
+Accuracy: overall 71%\n
+Subject 1: 79.56%\n
 Subject 2: 
 Subject 3: 63.47%
