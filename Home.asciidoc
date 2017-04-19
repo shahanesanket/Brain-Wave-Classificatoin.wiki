@@ -15,9 +15,7 @@ only one session data of one user: 41%
 
 Neural Network:
 Configuration: 75, 12, 8, 3
-
 12 - uniform relu
-
 8 - uniform relu
 3 - normal sigmoid
 loss = categorical_crossentropy
