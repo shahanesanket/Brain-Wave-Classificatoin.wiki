@@ -35,3 +35,6 @@ Accuracy: overall 71%
 Subject 1: 79.56%
 Subject 2: 70.44%
 Subject 3: 63.47%
+
+number of epochs = 1000
+Accuracy: overall 72.5%
